@@ -26,7 +26,7 @@ Instead of moving user accounts into a new database or rewriting your legacy dat
 
 * **Zero Database Schema Changes:** Connects to your existing MySQL database as-is. No existing tables or columns need to be modified.
 * **Easy, Zero-Downtime Password Migration:** Users with old plain-text passwords do not need to reset anything. The moment they log in, the Custom SPI verifies their password, converts it to a SHA-1 hash, and saves it back to MySQL automatically.
-* **Full Lifecycle Management (Two-Way Sync):** Creating users, updating profiles, resetting passwords, disabling accounts, or deleting users in Keycloak automatically stays in sync with MySQL.
+* **Full Lifecycle Management (Two-Way Sync):** Creating users, updating profiles, resetting passwords, disabling accounts, or deleting users in Keycloak automatically stays in sync with MySQL. https://drive.google.com/drive/folders/18N81k6Km3Fc1ZribKXU-0YoznCFXJyCY?usp=sharing
 * **Centralized Access Control:** Security rules and roles are managed in one place instead of being duplicated in every application.
 
 ---

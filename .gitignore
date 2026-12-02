@@ -1,0 +1,22 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# .NET build artifacts
+CorporateSecurityPortal/bin/
+CorporateSecurityPortal/obj/
+*.user
+*.suo
+.vs/
+
+# Maven / Java build artifacts
+keycloak-arde-spi/target/
+.idea/
+
+# Keycloak distribution binary (download separately)
+keycloak-26.7.2/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

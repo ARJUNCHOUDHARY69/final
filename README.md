@@ -170,7 +170,7 @@ Navigate to your Keycloak directory, make `bin/kc.sh` executable, and start Keyc
 ```bash
 cd /path/to/keycloak
 chmod +x bin/kc.sh
-./bin/kc.sh start-dev
+bin/kc.sh start-dev
 ```
 * **Keycloak URL:** `http://localhost:8080`
 * **Realm:** `ARDE`
